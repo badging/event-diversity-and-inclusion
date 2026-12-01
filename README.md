@@ -55,24 +55,23 @@ Four statuses exist for the Diversity and Inclusion Event Badging:
 | Reviewer | Reviews (last 6 months) | Total Reviews | Last Review Date | Last Assigned Date | Badge Level | Events Reviewed |
 |----------|-------------------------|---------------|------------------|--------------------|-------------|-----------------|
 | [Anita-ihuman](https://github.com/Anita-ihuman) | 1 | 43 | 2026-08-11 | 2026-09-14 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Anita-ihuman+is:closed) |
-| [harmonyelendu](https://github.com/harmonyelendu) | 17 | 38 | 2026-11-02 | 2026-10-29 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:harmonyelendu+is:closed) |
+| [harmonyelendu](https://github.com/harmonyelendu) | 15 | 38 | 2026-11-02 | 2026-10-29 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:harmonyelendu+is:closed) |
 | [tetris4](https://github.com/tetris4) | 3 | 35 | 2026-11-02 | 2026-10-29 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:tetris4+is:closed) |
 | [adeyinkaoresanya](https://github.com/adeyinkaoresanya) | 10 | 32 | 2026-10-09 | 2026-10-09 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:adeyinkaoresanya+is:closed) |
-| [peculiaruc](https://github.com/peculiaruc) | 5 | 31 | 2026-10-09 | 2026-09-14 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:peculiaruc+is:closed) |
+| [peculiaruc](https://github.com/peculiaruc) | 4 | 31 | 2026-10-09 | 2026-09-14 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:peculiaruc+is:closed) |
 | [KafayahL](https://github.com/KafayahL) | 2 | 31 | 2026-09-24 | 2026-09-14 | 🥇 Gold | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:KafayahL+is:closed) |
 | [Maryblessing](https://github.com/Maryblessing) | 1 | 27 | 2026-10-09 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Maryblessing+is:closed) |
-| [Young-W1](https://github.com/Young-W1) | 4 | 24 | 2026-10-09 | 2026-10-05 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Young-W1+is:closed) |
+| [Young-W1](https://github.com/Young-W1) | 3 | 24 | 2026-10-09 | 2026-10-05 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Young-W1+is:closed) |
 | [oma131](https://github.com/oma131) | 1 | 22 | 2026-07-16 | 2026-07-08 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:oma131+is:closed) |
-| [divya-mohan0209](https://github.com/divya-mohan0209) | 4 | 18 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:divya-mohan0209+is:closed) |
-| [Amalearner](https://github.com/Amalearner) | 4 | 18 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Amalearner+is:closed) |
-| [Ijeoma-Onwuka](https://github.com/Ijeoma-Onwuka) | 3 | 16 | 2026-07-16 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Ijeoma-Onwuka+is:closed) |
-| [JacobIsah](https://github.com/JacobIsah) | 3 | 15 | 2026-10-09 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:JacobIsah+is:closed) |
+| [divya-mohan0209](https://github.com/divya-mohan0209) | 3 | 18 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:divya-mohan0209+is:closed) |
+| [Amalearner](https://github.com/Amalearner) | 3 | 18 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Amalearner+is:closed) |
+| [Ijeoma-Onwuka](https://github.com/Ijeoma-Onwuka) | 2 | 16 | 2026-07-16 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Ijeoma-Onwuka+is:closed) |
+| [JacobIsah](https://github.com/JacobIsah) | 2 | 15 | 2026-10-09 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:JacobIsah+is:closed) |
 | [riahtgl](https://github.com/riahtgl) | 2 | 14 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:riahtgl+is:closed) |
 | [ijayhub](https://github.com/ijayhub) | 2 | 13 | 2026-09-24 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:ijayhub+is:closed) |
-| [Arya-AD](https://github.com/Arya-AD) | 2 | 12 | 2026-07-08 | 2026-09-24 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Arya-AD+is:closed) |
-| [Mo-wo](https://github.com/Mo-wo) | 3 | 12 | 2026-10-09 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Mo-wo+is:closed) |
-| [winnerbright](https://github.com/winnerbright) | 2 | 12 | 2026-07-16 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:winnerbright+is:closed) |
-| [the-techgurl](https://github.com/the-techgurl) | 1 | 8 | 2026-06-02 | 2026-07-08 | 🥉 Bronze | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:the-techgurl+is:closed) |
+| [Arya-AD](https://github.com/Arya-AD) | 1 | 12 | 2026-07-08 | 2026-09-24 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Arya-AD+is:closed) |
+| [Mo-wo](https://github.com/Mo-wo) | 2 | 12 | 2026-10-09 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Mo-wo+is:closed) |
+| [winnerbright](https://github.com/winnerbright) | 1 | 12 | 2026-07-16 | 2026-09-14 | 🥈 Silver | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:winnerbright+is:closed) |
 
 ---
 
@@ -92,6 +91,7 @@ Four statuses exist for the Diversity and Inclusion Event Badging:
 | [Victorybrown](https://github.com/Victorybrown) | 11 | 2023-07-08 | 2024-04-24 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Victorybrown+is:closed) |
 | [Delight362](https://github.com/Delight362) | 10 | 2024-03-28 | 2024-10-14 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Delight362+is:closed) |
 | [Omokiti](https://github.com/Omokiti) | 9 | 2025-06-16 | 2025-06-02 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Omokiti+is:closed) |
+| [the-techgurl](https://github.com/the-techgurl) | 8 | 2026-06-02 | 2026-07-08 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:the-techgurl+is:closed) |
 | [klumb](https://github.com/klumb) | 8 | 2025-03-05 | 2025-02-25 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:klumb+is:closed) |
 | [Abenacodes](https://github.com/Abenacodes) | 8 | 2024-10-15 | 2024-10-14 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:Abenacodes+is:closed) |
 | [kaxada](https://github.com/kaxada) | 8 | 2023-06-27 | 2024-03-06 | 🎖️ Honour | [View](https://github.com/badging/event-diversity-and-inclusion/issues?q=is:issue+assignee:kaxada+is:closed) |
@@ -115,7 +115,7 @@ Four statuses exist for the Diversity and Inclusion Event Badging:
 ### Welcome Back Highlight  
 _No past reviewer has returned recently._
 
-_Last Updated: 2026-11-24_  
+_Last Updated: 2026-12-01_  
 
 
 <!-- REVIEWER_SPOTLIGHT_END -->
